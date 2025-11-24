@@ -14,7 +14,7 @@ void Run()
         ChangeWord();
     } else
     {
-        Console.WriteLine("Invalid choice. PLease select 1 or 2");
+        Console.WriteLine("Invalid choice. Please select 1 or 2");
     }
 
 }
@@ -45,4 +45,5 @@ void ChangeWord()
             newWord = newWord + text[i];
         }
     }
+    Console.WriteLine(newWord);
 }
